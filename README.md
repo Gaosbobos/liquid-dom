@@ -61,3 +61,11 @@ The liquid-glass renderer requires WebGPU. DOM-backed `Html` content also requir
 The DOM and React packages can build scene graphs in any browser-like environment, but rendering requires a browser with `navigator.gpu`; rendering DOM-backed content additionally requires the Chrome flag above. Three integrations require Three's WebGPU renderer, not WebGLRenderer.
 
 Reference: [WICG HTML-in-Canvas](https://wicg.github.io/html-in-canvas/).
+
+
+## 💾 Data Warning
+Make backup before upgrading versions.
+Corruption risk exists on custom operations.
+## 📄 License
+![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)
+[Apache-2.0](https://apache.org/licenses/LICENSE-2.0)
